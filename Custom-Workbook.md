@@ -1,4 +1,4 @@
-## Custom styles
+
 You can create custom cells/rows/sheets:
 ```java
 new XsWorkbook(
